@@ -65,7 +65,7 @@ store.on("error",(err)=>{
 // setting up session 
 const sessionOptions= {
     store,
-    secret:process.env.SECRETgit,
+    secret:process.env.SECRET,
     resave: false,
     saveUninitialized: true,
     cookie:{
